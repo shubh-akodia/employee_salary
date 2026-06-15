@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Calibri, sans-serif;
+}
+
+/* Background */
+body{
+    background: #f6f9ff;
+    padding: 30px;
+    color: #2c3e50;
+}
+
+/* Heading */
+h1{
+    color: #1e3d72;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 2px #d0d0d0;
+}
+
+/* All form elements */
+input, select{
+    width: 280px;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border: 1px solid #bcc7d8;
+    border-radius: 6px;
+    font-size: 16px;
+    background: #ffffff;
+}
+
+/* Disabled look */
+input:disabled, select:disabled{
+    background: #e9edf5;
+    color: #7a7a7a;
+}
+
+/* Hover */
+input:hover, select:hover{
+    border-color: #6699ff;
+}
+
+/* Focus */
+input:focus, select:focus{
+    border-color: #3366ff;
+    outline: none;
+    box-shadow: 0 0 4px rgba(51,102,255,0.6);
+}
+
+/* Radio buttons */
+.cl_days{
+    transform: scale(1.2);
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+/* CL Fields box */
+#cl_fields{
+    background: #f0f5ff;
+    padding: 18px;
+    border: 1px solid #c8d5ff;
+    border-radius: 8px;
+    width: 320px;
+    margin-bottom: 20px;
+}
+
+/* Section heading */
+#cl_fields:before{
+    content: "CL Salary Details";
+    font-weight: bold;
+    color: #1e3d72;
+    display: block;
+    margin-bottom: 12px;
+}
+
+/* Placeholder color */
+::placeholder{
+    color: #666;
+}
+
+/* Salary result boxes */
+#final_amount, #emp_total_salary{
+    background: #fff8d6;
+    border: 1px solid #f0dc7a;
+    font-weight: bold;
+    color: #5b4b00;
+}
+
+/* Center Alignment */
+center{
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media(max-width: 480px){
+    input, select{
+        width: 100%;
+    }
+    #cl_fields{
+        width: 100%;
+    }
+}
